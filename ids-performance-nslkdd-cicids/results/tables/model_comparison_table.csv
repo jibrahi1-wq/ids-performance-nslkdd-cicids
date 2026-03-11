@@ -1,0 +1,9 @@
+Dataset,Model,Accuracy,Precision,Recall,F1-Score,Train Time (s),Peak Mem (MB),Inference (samp/s)
+NSL-KDD,Decision Tree (Baseline),0.8650,0.8573,0.8650,0.8275,N/A,N/A,N/A
+NSL-KDD,Random Forest,0.8659,0.7722,0.8659,0.8145,2.18,see note,see note
+NSL-KDD,XGBoost,0.8642,0.8246,0.8642,0.8150,19.67,1.2,193348
+NSL-KDD,MLP Neural Network,0.8503,0.8780,0.8503,0.8045,89.91,140.9,545634
+CICIDS2017,Decision Tree (Baseline),0.9975,0.9970,0.9975,0.9971,N/A,N/A,N/A
+CICIDS2017,Random Forest,0.9983,0.9982,0.9983,0.9980,185.11,see note,see note
+CICIDS2017,XGBoost,0.9990,0.9989,0.9990,0.9989,161.2,21.6,239611
+CICIDS2017,MLP Neural Network,0.9957,0.9957,0.9957,0.9953,2355.02,2093.4,390556
